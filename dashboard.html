@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Disability & Employment Data Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#treemap-svg">Skip to visualization</a>
+
+  <header class="topbar" role="banner" aria-label="Dashboard header">
+    <div class="topbar-left">
+      <a href="index.html" class="back-link" aria-label="Back to project overview">← Overview</a>
+      <button id="sidebar-toggle" aria-label="Toggle filters sidebar" title="Toggle filters">☰ Filters</button>
+      <h1>Disability & Employment Data Dashboard</h1>
+    </div>
+    <div class="topbar-right" role="toolbar" aria-label="Global actions">
+      <button id="reset-btn" aria-label="Reset filters">Reset</button>
+      <button id="expand-all" aria-label="Expand all nodes">Expand All</button>
+      <button id="collapse-all" aria-label="Collapse all nodes">Collapse All</button>
+      <button id="mode-toggle" aria-label="Toggle dark mode">Dark</button>
+    </div>
+  </header>
+
+  <div class="app-body">
+    <!-- Left sidebar: filters -->
+    <aside id="left-sidebar" class="left-sidebar" role="region" aria-label="Filters">
+      <h2 class="sidebar-title">Filters</h2>
+
+      <div class="field">
+        <label for="source-type-filter">Source Type</label>
+        <select id="source-type-filter">
+          <option value="All">All</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="age-filter">Age</label>
+        <select id="age-filter">
+          <option value="All">All</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label>Employment Rate (%)</label>
+        <div class="rate-row">
+          <input type="number" id="rate-min" placeholder="Min" step="0.01" aria-label="Employment rate minimum">
+          <input type="number" id="rate-max" placeholder="Max" step="0.01" aria-label="Employment rate maximum">
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="year-filter">Data Year</label>
+        <select id="year-filter">
+          <option value="All">All</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="hq-filter">Headquarters</label>
+        <select id="hq-filter">
+          <option value="All">All</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="color-by">Color By</label>
+        <select id="color-by">
+          <option value="Source Type">Source Type</option>
+          <option value="Age">Age</option>
+          <option value="DataYear">Year</option>
+          <option value="HQ">Headquarters</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="palette-select">Palette</label>
+        <select id="palette-select">
+          <option value="default">Default</option>
+          <option value="colorblind">Color-blind safe</option>
+          <option value="high-contrast">High contrast</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="text-size">Text size</label>
+        <input id="text-size" type="range" min="10" max="20" step="1" value="12" aria-label="Text size">
+      </div>
+
+      <div class="sidebar-actions">
+        <button id="apply-filters" aria-label="Apply filters">Apply</button>
+        <button id="reset-sidebar" aria-label="Reset sidebar filters">Reset</button>
+      </div>
+    </aside>
+
+    <!-- Main area -->
+    <main id="main-area" class="main-area">
+      <div class="legend-row" aria-label="Legend and export">
+        <div id="legend" role="region" aria-live="polite" aria-label="Legend"></div>
+        <div class="export-actions">
+          <button id="export-csv" aria-label="Export current view to CSV">Export CSV</button>
+        </div>
+      </div>
+
+      <section id="treemap-container" aria-label="Tree visualization" role="region">
+        <!-- SVG inserted by JS -->
+        <div id="zoom-controls" role="group" aria-label="Zoom and pan controls">
+          <button id="zoom-in" aria-label="Zoom in">＋</button>
+          <button id="zoom-out" aria-label="Zoom out">−</button>
+          <button id="zoom-reset" aria-label="Reset zoom">Reset</button>
+          <div class="pan-row">
+            <button id="pan-left" aria-label="Pan left">←</button>
+            <button id="pan-up" aria-label="Pan up">↑</button>
+            <button id="pan-down" aria-label="Pan down">↓</button>
+            <button id="pan-right" aria-label="Pan right">→</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Right details panel -->
+  <aside id="details-panel" class="details-panel" aria-hidden="true" role="complementary" aria-label="Source details">
+    <button id="close-details" aria-label="Close details">✕</button>
+    <div id="source-details">
+      <h2>Source Information</h2>
+      <p>Click a leaf node to view details.</p>
+    </div>
+  </aside>
+
+  <footer>
+    <p>Data compiled from various public sources for educational purposes.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

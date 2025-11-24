@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Disability & Employment Data Pathways – UIC</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="landing">
+  <header class="landing-header" role="banner">
+    <div class="landing-header-text">
+      <p class="landing-eyebrow">
+        University of Illinois Chicago · College of Applied Health Sciences · Department of Disability and Human Development
+      </p>
+      <h1>Disability &amp; Employment Data Pathways</h1>
+      <p class="landing-tagline">
+        An academic project mapping the key organizations, surveys, and legislation behind
+        disability and employment data in the United States.
+      </p>
+    </div>
+
+    <div class="landing-logo-strip" aria-label="Project logos">
+      <!-- Replace these with <img> tags once you have actual logos -->
+      <div class="logo-placeholder">UIC logo</div>
+    </div>
+  </header>
+
+  <main class="landing-main">
+    <!-- About the project -->
+    <section class="landing-section landing-intro" aria-labelledby="about-project-heading">
+      <div class="landing-intro-text">
+        <h2 id="about-project-heading">About this project</h2>
+        <p>
+          This visualization was developed by the
+          <strong>Department of Disability and Human Development</strong> at the
+          University of Illinois Chicago, College of Applied Health Sciences. It is intended as a teaching and exploration tool
+          for understanding where disability and employment data comes from and how
+          different organizations connect to one another.
+        </p>
+        <p>
+          The interactive tree shows relationships between <em>federal agencies</em>,
+          <em>academic centers</em>, <em>foundations</em>, <em>non-profits</em>,
+          and <em>key legislation</em>, along with details such as age coverage,
+          employment rates, and primary data sources compiled in the underlying dataset.
+        </p>
+
+        <div class="landing-cta-row">
+          <a class="primary-btn" href="dashboard.html">
+            View interactive visualization
+          </a>
+          <a class="secondary-btn" href="#flowchart-section">
+            View original flowchart
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Original flowchart -->
+    <section id="flowchart-section" class="landing-section flowchart-section" aria-labelledby="flowchart-heading">
+      <div class="flowchart-layout">
+        <div class="flowchart-text">
+          <h2 id="flowchart-heading">Original flowchart</h2>
+          <p>
+            The interactive visualization is based on this flowchart, which maps
+            pathways between government surveys, academic centers, foundations,
+            non-profit organizations, and legislation related to disability and employment.
+          </p>
+          <p>
+            You can click the diagram to open a full-size, zoomable version in an overlay.
+            On smaller screens, use pinch-to-zoom once it is open.
+          </p>
+        </div>
+
+        <figure class="flowchart-card">
+          <!-- Replace flowchart.png with your actual exported filename -->
+          <img
+            id="flowchart-image"
+            class="flowchart-image"
+            src="flowchart.png"
+            alt="Flowchart showing relationships between disability and employment data sources, as used for this project."
+          />
+          <figcaption class="flowchart-caption">
+            Disability &amp; Employment data sources flowchart (static reference diagram).
+          </figcaption>
+          <button type="button" class="secondary-btn flowchart-zoom-btn">
+            Open full-size diagram
+          </button>
+        </figure>
+      </div>
+    </section>
+
+    <!-- How to read the dashboard -->
+    <section class="landing-section" aria-labelledby="how-to-read-heading">
+      <h2 id="how-to-read-heading">How to read the interactive visualization</h2>
+      <ul class="landing-bullets">
+        <li>
+          The tree is organized by <strong>source type</strong> (e.g., Government,
+          Foundations, Academic centers, Non-profits, Legislation). Each category sits on
+          its own branch.
+        </li>
+        <li>
+          <strong>Leaf nodes</strong> represent specific sources such as surveys,
+          programs, or organizations (for example, “American Community Survey (ACS)”,
+          “Kessler Foundation”, or “Workforce Innovation and Opportunity Act of 2014”).
+        </li>
+        <li>
+          Click a <strong>leaf</strong> to open a panel with structured metadata:
+          age range, employment rates (where available), data years, HQ, and source links.
+        </li>
+        <li>
+          Use the <strong>filters</strong> (Source Type, Age, Data Year, HQ, Employment
+          Rate range) to narrow the tree to specific subsets of the data.
+        </li>
+        <li>
+          The <strong>color-by</strong> and <strong>palette</strong> controls let you
+          recolor the tree by source type, age, year, or headquarters to support
+          different analytic views.
+        </li>
+      </ul>
+    </section>
+
+    <!-- Contributors -->
+    <section class="landing-section" aria-labelledby="contributors-heading">
+      <h2 id="contributors-heading">Contributors</h2>
+      <p>
+        Replace this placeholder text with the appropriate acknowledgements for your
+        course, lab, or department. Typical entries might include:
+      </p>
+      <ul class="landing-bullets">
+        <li><strong>Faculty lead:</strong> [Name], Department of Disability and Human Development</li>
+        <li><strong>Student researchers:</strong> [Names]</li>
+        <li><strong>Data &amp; methods support:</strong> [Center / Program]</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="landing-footer">
+    <p>
+      This site is for educational and research purposes and should not be used as a
+      substitute for primary data publications from the listed organizations.
+    </p>
+    <p class="landing-footer-links">
+      <a href="https://ahs.uic.edu/academics/disability-and-human-development/" target="_blank" rel="noopener noreferrer">
+        UIC Department of Disability and Human Development
+      </a>
+      <!-- ·
+      <a href="https://idhd.ahs.uic.edu/" target="_blank" rel="noopener noreferrer">
+        Institute on Disability and Human Development
+      </a> -->
+    </p>
+  </footer>
+
+  <!-- Full-screen image overlay -->
+  <div id="image-overlay" class="image-overlay" aria-hidden="true">
+    <div class="image-overlay-inner" role="dialog" aria-modal="true" aria-label="Full-size flowchart image">
+      <button type="button" class="overlay-close" aria-label="Close full-size image">×</button>
+      <img
+        src="flowchart.png"
+        alt="Full-size version of the disability and employment data flowchart."
+      />
+    </div>
+  </div>
+
+  <!-- Tiny vanilla JS for image overlay -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const img = document.getElementById("flowchart-image");
+      const overlay = document.getElementById("image-overlay");
+      if (!img || !overlay) return;
+
+      const closeBtn = overlay.querySelector(".overlay-close");
+      const openBtn = document.querySelector(".flowchart-zoom-btn");
+
+      function openOverlay() {
+        overlay.setAttribute("aria-hidden", "false");
+        overlay.classList.add("open");
+        if (closeBtn) closeBtn.focus();
+      }
+
+      function closeOverlay() {
+        overlay.setAttribute("aria-hidden", "true");
+        overlay.classList.remove("open");
+      }
+
+      img.addEventListener("click", openOverlay);
+      if (openBtn) openBtn.addEventListener("click", openOverlay);
+      if (closeBtn) closeBtn.addEventListener("click", closeOverlay);
+
+      overlay.addEventListener("click", function (event) {
+        if (event.target === overlay) {
+          closeOverlay();
+        }
+      });
+
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && overlay.classList.contains("open")) {
+          closeOverlay();
+        }
+      });
+    });
+  </script>
+</body>
+</html>

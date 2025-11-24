@@ -1,0 +1,495 @@
+{
+  "name": "All Data Sources",
+  "children": [
+    {
+      "name": "Academic/ ?",
+      "children": [
+        {
+          "name": "Cornell University - Disabilty Statistics (Yang tan Institute), Institute on employment and disability",
+          "details": {
+            "SourceLink": "",
+            "HQ": "",
+            "DisabilityCategory": "Hearing Disability , Visual Disability, Cognitive Disability, Ambulatory Disability, Self-Care Disability ",
+            "Age": "21-64",
+            "RaceEthnicity": "",
+            "EmploymentRate": 45.0,
+            "DataYear": "2022",
+            "RawDataSource": "ACS",
+            "Collaboration": "Centre for large data research in data sharing and rehabliation (CLDR), NIH"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Academic/Non-profit",
+      "children": [
+        {
+          "name": "Annual Disability Statistics Compendium",
+          "details": {
+            "SourceLink": "https://disabilitycompendium.org/#:~:text=The%20Annual%20Disability%20Statistics%20Compendium,agencies%20together%20in%20one%20place.",
+            "HQ": "",
+            "DisabilityCategory": "Not Available",
+            "Age": "18-64",
+            "RaceEthnicity": "",
+            "EmploymentRate": 40.7,
+            "DataYear": "2023",
+            "RawDataSource": "Census Bureau: https://www.census.gov/programssurveys/acs/data/experimental-data/2020-1-year-pums.html).",
+            "Collaboration": "University of New Hampshire, Rehabilitation Research and Training Center on Disability Statistics and Demographics,  National Institute on Disability, Independent Living, and Rehabilitation\nResearch (NIDILRR)"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Federal funder /government",
+      "children": [
+        {
+          "name": "Rehabilitation Services Administration",
+          "details": {
+            "SourceLink": "https://rsa.ed.gov/about",
+            "HQ": "",
+            "DisabilityCategory": "Persons with a physical or mental impairment which substantially limits one or more major life activities",
+            "Age": "18-64",
+            "RaceEthnicity": "",
+            "EmploymentRate": 43.8,
+            "DataYear": "Not Available",
+            "RawDataSource": "U.S. Census Bureau's American Community Survey",
+            "Collaboration": "state vocational rehabilitation agencies and other government entities"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Foundation",
+      "children": [
+        {
+          "name": "Kessler",
+          "details": {
+            "SourceLink": "https://kesslerfoundation.org/researchcenter-employment-and-disability-researchemployment-and-disability-survey-2020/2020-survey",
+            "HQ": "",
+            "DisabilityCategory": "These questions cover serious difficulty with hearing, vision (even when wearing glasses), concentrating, remembering, or making decisions, walking or climbing stairs, dressing or bathing, and doing errands alone due to a physical, mental, or emotional condition. ",
+            "Age": "18-64",
+            "RaceEthnicity": "",
+            "EmploymentRate": 37.0,
+            "DataYear": "2020-2022",
+            "RawDataSource": "University of New Hampshire",
+            "Collaboration": "University of New Hampshire"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Funding Source (Federal), Administation of community living, ",
+      "children": [
+        {
+          "name": "ARRT(advanced-rehabilitation-research-training)",
+          "details": {
+            "SourceLink": "https://iod.unh.edu/advanced-rehabilitation-research-training-arrt/about",
+            "HQ": "",
+            "DisabilityCategory": "Its an Exam",
+            "Age": "",
+            "RaceEthnicity": "",
+            "EmploymentRate": null,
+            "DataYear": "Not Available",
+            "RawDataSource": "Its an Exam",
+            "Collaboration": "National Institute on Disability, Independent Living, and Rehabilitation Research (NIDILRR)"
+          }
+        }
+      ]
+    },
+    {
+      "name": "German Online Platform",
+      "children": [
+        {
+          "name": "Statista",
+          "details": {
+            "SourceLink": "https://www.statista.com/topics/8397/disability-employment-in-the-us/#editorsPicks",
+            "HQ": "German Online Platform",
+            "DisabilityCategory": "Education (High School Diploma, High School Graduate,Associate Graduate, Bachelor's or higher)",
+            "Age": "21-64",
+            "RaceEthnicity": "",
+            "EmploymentRate": 30.8,
+            "DataYear": "2009 - 2023",
+            "RawDataSource": "BLS-> CPS -> US Census",
+            "Collaboration": "BLS, CPS"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Government",
+      "children": [
+        {
+          "name": "U.S. DEPARTMENT OF LABOR - Office of disability ",
+          "details": {
+            "SourceLink": " https://www.dol.gov/agencies/odep/research-evaluation/statistics ",
+            "HQ": "",
+            "DisabilityCategory": "Has a physical or mental impairment that substantially limits one or more major life activities. Has a record of such an impairment. ",
+            "Age": "16-64",
+            "RaceEthnicity": "",
+            "EmploymentRate": 37.2,
+            "DataYear": "2008 - 2024",
+            "RawDataSource": "U.S. Census Bureau",
+            "Collaboration": "No direct collaborations with private companies"
+          }
+        },
+        {
+          "name": "U.S. Bureau of Labor Statistics",
+          "details": {
+            "SourceLink": "https://www.bls.gov/news.release/disabl.nr0.htm",
+            "HQ": "",
+            "DisabilityCategory": "These questions cover serious difficulty with hearing, vision (even when wearing glasses), concentrating, remembering, or making decisions, walking or climbing stairs, dressing or bathing, and doing errands alone due to a physical, mental, or emotional condition. ",
+            "Age": "16-64",
+            "RaceEthnicity": "",
+            "EmploymentRate": 37.1,
+            "DataYear": "2023",
+            "RawDataSource": "Main Raw data from US Census. The Current Population Survey (CPS), which is a monthly survey of households conducted by the BLS in conjunction with the U.S. Census Bureau. The Quarterly Census of Employment and Wages (QCEW), which compiles employment and wage data from employers across the United States. The Occupational Employment Statistics (OES) survey, which provides wage and employment estimates by occupation.",
+            "Collaboration": "No direct collaborations with private companies"
+          }
+        },
+        {
+          "name": "Centers for Disease control and prevention",
+          "details": {
+            "SourceLink": "https://www.cdc.gov/mmwr/volumes/72/wr/mm7220a1.htm",
+            "HQ": "",
+            "DisabilityCategory": "Hearing, Vision, Cognitive, Mobility, Self Care, Idependent living",
+            "Age": "18-64",
+            "RaceEthnicity": "",
+            "EmploymentRate": 38.4,
+            "DataYear": "2016Ð2020",
+            "RawDataSource": "health surveys (like NHIS, BRFSS) -> Behavioral Risk Factor Surveillance System (BRFSS) -> BLS",
+            "Collaboration": "National Institute for Occupational Safety and Health"
+          }
+        },
+        {
+          "name": "Social Security Administration",
+          "details": {
+            "SourceLink": "https://www.thinkwork.org/node/487",
+            "HQ": "",
+            "DisabilityCategory": "Persons with a physical or mental impairment which substantially limits one or more major life activities",
+            "Age": "18-64",
+            "RaceEthnicity": "",
+            "EmploymentRate": 16.0,
+            "DataYear": "2000-2021",
+            "RawDataSource": "National Core Indicators, Supplemental Security Income and Social Security Disability\nInsurance beneficiaries",
+            "Collaboration": "Social Security Disability Insurance (DI) and Supplemental Security Income (SSI)"
+          }
+        },
+        {
+          "name": "Center for Medicare & Medicaid Services (CMS)",
+          "details": {
+            "SourceLink": "https://www.medicaid.gov/medicaid/long-term-services-supports/medicaid-employment-initiatives/index.html",
+            "HQ": "",
+            "DisabilityCategory": "Not Available",
+            "Age": "Not Available",
+            "RaceEthnicity": "",
+            "EmploymentRate": null,
+            "DataYear": "Not Available",
+            "RawDataSource": "CHIP Annual Reporting Template System (CARTS), Statistical Enrollment Data System (SEDS), Quality Measures Reporting (QMR), Managed Care Reporting (MCR)",
+            "Collaboration": "CMS partners with Department of Labor (DOL)/Office of Disability Policy (ODEP)"
+          }
+        },
+        {
+          "name": "Workforce Innovation and Opportunity Act of 2014 (WIOA)",
+          "details": {
+            "SourceLink": "https://cte.ed.gov/legislation/about-wioa",
+            "HQ": "",
+            "DisabilityCategory": "Not Available",
+            "Age": "Not Available",
+            "RaceEthnicity": "",
+            "EmploymentRate": null,
+            "DataYear": "Not Available",
+            "RawDataSource": "U.S. Department of Labor (DOL)",
+            "Collaboration": "U.S. Department of Labor (DOL)"
+          }
+        },
+        {
+          "name": "American Community Survey (ACS)",
+          "details": {
+            "SourceLink": "https://www.thinkwork.org/node/486",
+            "HQ": "",
+            "DisabilityCategory": " Hearing difficulty, vision difficulty, cognitive difficulty, ambulatory difficulty, self-care difficulty, and independent living difficulty",
+            "Age": "16Ð64",
+            "RaceEthnicity": "",
+            "EmploymentRate": 33.9,
+            "DataYear": "2021",
+            "RawDataSource": "US Census Bureau",
+            "Collaboration": "US Census Bureau"
+          }
+        },
+        {
+          "name": "NHIS",
+          "details": {
+            "SourceLink": "https://www.cdc.gov/nchs/nhis/nhis_disability.htm",
+            "HQ": "",
+            "DisabilityCategory": "Not Available",
+            "Age": "Not Available",
+            "RaceEthnicity": "",
+            "EmploymentRate": null,
+            "DataYear": "Not Available",
+            "RawDataSource": "Office of the Assistant Secretary for Planning and Evaluation, Health and Human Services; Office of Supplemental Security Income, Social Security Administration (SSA); Office of Disability, SSA; and Bureau of Maternal and Child Health, Health Resources Administration",
+            "Collaboration": "Office of the Assistant Secretary for Planning and Evaluation, Health and Human Services; Office of Supplemental Security Income, Social Security Administration (SSA); Office of Disability, SSA; and Bureau of Maternal and Child Health, Health Resources Administration"
+          }
+        },
+        {
+          "name": "CPS-Annulaizzed Disability Employment Statistics",
+          "details": {
+            "SourceLink": "https://www.bls.gov/cps/cpsdisability.htm",
+            "HQ": "",
+            "DisabilityCategory": "These questions cover serious difficulty with hearing, vision (even when wearing glasses), concentrating, remembering, or making decisions, walking or climbing stairs, dressing or bathing, and doing errands alone due to a physical, mental, or emotional condition. ",
+            "Age": "16-64",
+            "RaceEthnicity": "",
+            "EmploymentRate": null,
+            "DataYear": "",
+            "RawDataSource": "BLS->  US Census",
+            "Collaboration": ""
+          }
+        },
+        {
+          "name": "CPS Survey Population Estimates",
+          "details": {
+            "SourceLink": "https://www.bls.gov/cps/",
+            "HQ": "",
+            "DisabilityCategory": "These questions cover serious difficulty with hearing, vision (even when wearing glasses), concentrating, remembering, or making decisions, walking or climbing stairs, dressing or bathing, and doing errands alone due to a physical, mental, or emotional condition. ",
+            "Age": "16-64",
+            "RaceEthnicity": "",
+            "EmploymentRate": null,
+            "DataYear": "",
+            "RawDataSource": "BLS-> US Census",
+            "Collaboration": ""
+          }
+        },
+        {
+          "name": "CPS-Disability Supplement",
+          "details": {
+            "SourceLink": "https://www.census.gov/data/datasets/time-series/demo/cps/cps-supp_cps-repwgt/cps-disability.html",
+            "HQ": "",
+            "DisabilityCategory": "",
+            "Age": "",
+            "RaceEthnicity": "",
+            "EmploymentRate": null,
+            "DataYear": "",
+            "RawDataSource": "U.S. Census Bureau",
+            "Collaboration": ""
+          }
+        },
+        {
+          "name": "Survey of Income and Program Participation (SIPP)",
+          "details": {
+            "SourceLink": "https://www.census.gov/programs-surveys/sipp.html",
+            "HQ": "",
+            "DisabilityCategory": "",
+            "Age": "",
+            "RaceEthnicity": "",
+            "EmploymentRate": null,
+            "DataYear": "",
+            "RawDataSource": "U.S. Census Bureau",
+            "Collaboration": ""
+          }
+        },
+        {
+          "name": "National Organization on Disability",
+          "details": {
+            "SourceLink": "https://nod.org/",
+            "HQ": "",
+            "DisabilityCategory": "",
+            "Age": "",
+            "RaceEthnicity": "",
+            "EmploymentRate": null,
+            "DataYear": "",
+            "RawDataSource": "",
+            "Collaboration": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "Legislative",
+      "children": [
+        {
+          "name": "Americans with disabilities act",
+          "details": {
+            "SourceLink": "https://adata.org/factsheet/sources-disability-data",
+            "HQ": "",
+            "DisabilityCategory": "Hearing Disability, Visual Disability, Cognitive Disability, Ambulatory Disability, Self-Care Disability",
+            "Age": "20-64",
+            "RaceEthnicity": "",
+            "EmploymentRate": null,
+            "DataYear": "2010",
+            "RawDataSource": "The ADA itself is a law and does not gather data but make use of CPS and ACS",
+            "Collaboration": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "Likely Government",
+      "children": [
+        {
+          "name": "The Washington Group on Disability Statistics (WG)Ê- United Nations Agencies",
+          "details": {
+            "SourceLink": "https://www.washingtongroup-disability.com/",
+            "HQ": "",
+            "DisabilityCategory": "Not Available",
+            "Age": "Not Available",
+            "RaceEthnicity": "",
+            "EmploymentRate": null,
+            "DataYear": "Not Available",
+            "RawDataSource": "United Nations (UN) sponsored City Group",
+            "Collaboration": "United Nations (UN) sponsored City Group, UN agencies (e.g., UNICEF, ILO, World Bank), bilateral aid agencies (e.g., DFID, DFAT, USAID), NGOs (e.g., Humanity & Inclusion, Sightsavers), Disabled PeopleÕs Organizations (DPOs), and researchers."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Non-profit member organization",
+      "children": [
+        {
+          "name": "National Core Indicators¨Ê(NCI¨),  National Association of State Directors of Developmental Disabilities Services (NASDDDS),HSRI",
+          "details": {
+            "SourceLink": "https://www.nationalcoreindicators.org/",
+            "HQ": "",
+            "DisabilityCategory": "Not Available",
+            "Age": "18-64",
+            "RaceEthnicity": "",
+            "EmploymentRate": null,
+            "DataYear": "Not Available",
+            "RawDataSource": "In-Person Survey (IPS), Family Surveys, State of the Workforce Survey",
+            "Collaboration": "National Association of State Directors of Developmental Disabilities Services (NASDDDS) and the Human Services Research Institute (HSRI)."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Not Available",
+      "children": [
+        {
+          "name": "PUMS",
+          "details": {
+            "SourceLink": "https://www.census.gov/programs-surveys/acs/microdata.html",
+            "HQ": "",
+            "DisabilityCategory": "Not Available",
+            "Age": "Not Available",
+            "RaceEthnicity": "",
+            "EmploymentRate": null,
+            "DataYear": "Not Available",
+            "RawDataSource": "U.S. Census BureauÕs ACS",
+            "Collaboration": "U.S. Census BureauÕs ACS"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Private Foundation",
+      "children": [
+        {
+          "name": "Ford Foundation",
+          "details": {
+            "SourceLink": "https://www.fordfoundation.org/work/challenging-inequality/disability-rights/",
+            "HQ": "",
+            "DisabilityCategory": "These questions cover serious difficulty with hearing, vision (even when wearing glasses), concentrating, remembering, or making decisions, walking or climbing stairs, dressing or bathing, and doing errands alone due to a physical, mental, or emotional condition. ",
+            "Age": "Not Available",
+            "RaceEthnicity": "",
+            "EmploymentRate": null,
+            "DataYear": "Not Available",
+            "RawDataSource": "ADA",
+            "Collaboration": "Not Available"
+          }
+        }
+      ]
+    },
+    {
+      "name": "University centre for excellence",
+      "children": [
+        {
+          "name": "University of New Hampshire - Institute on diability",
+          "details": {
+            "SourceLink": "https://iod.unh.edu/new-hampshire-disability-statistics",
+            "HQ": "",
+            "DisabilityCategory": "These questions cover serious difficulty with hearing, vision (even when wearing glasses), concentrating, remembering, or making decisions, walking or climbing stairs, dressing or bathing, and doing errands alone due to a physical, mental, or emotional condition. ",
+            "Age": "18-64",
+            "RaceEthnicity": "",
+            "EmploymentRate": null,
+            "DataYear": "Not Available",
+            "RawDataSource": "U.S. Census BureauÕs ACS",
+            "Collaboration": "Annual Disability Statistics Collection"
+          }
+        },
+        {
+          "name": "Institute for Community Inclusion (UMass)",
+          "details": {
+            "SourceLink": "https://www.communityinclusion.org/projects/statedata/ ,  https://www.communityinclusion.org/pdf/site-visit.pdf",
+            "HQ": "Boston",
+            "DisabilityCategory": "Not Available",
+            "Age": "Not Available",
+            "RaceEthnicity": "",
+            "EmploymentRate": null,
+            "DataYear": "Not Available",
+            "RawDataSource": " Rehabilitation Services Administration, Social Security Administration, state mental health agencies, the U.S. Census Bureau's American Community Survey, the National Core Indicators Project, and the U.S. Department of Labor.",
+            "Collaboration": " Rehabilitation Services Administration, Social Security Administration, state mental health agencies, the U.S. Census Bureau's American Community Survey, the National Core Indicators Project, and the U.S. Department of Labor."
+          }
+        },
+        {
+          "name": "The National Report on Employment Services and Outcomes Through 2021",
+          "details": {
+            "SourceLink": "https://www.thinkwork.org/data-note-88-summary-statedata-national-report-employment-services-and-outcomes-through-2021",
+            "HQ": "Boston",
+            "DisabilityCategory": "Not Available",
+            "Age": "Not Available",
+            "RaceEthnicity": "",
+            "EmploymentRate": null,
+            "DataYear": "2021",
+            "RawDataSource": "American Community Survey (ACS",
+            "Collaboration": "Institute for Community Inclusion (ICI), University of Massachusetts Boston"
+          }
+        },
+        {
+          "name": "VOCATIONAL REHABILITATION SERVICES AND OUTCOMES OF PEOPLE WITH INTELLECTUAL DISABILITIES",
+          "details": {
+            "SourceLink": "https://www.thinkwork.org/sites/default/files/2024-01/DN82_R.pdf",
+            "HQ": "Boston",
+            "DisabilityCategory": "Not Available",
+            "Age": "Not Available",
+            "RaceEthnicity": "",
+            "EmploymentRate": null,
+            "DataYear": "2013-2022",
+            "RawDataSource": "Rehabilitation Services Administration 911 (RSA-911)",
+            "Collaboration": "Institute for Community Inclusion, University of Massachusetts Boston"
+          }
+        },
+        {
+          "name": "INTELLECTUAL AND DEVELOPMENTAL DISABILITIES AGENCIESÕ EMPLOYMENT AND DAY SERVICES",
+          "details": {
+            "SourceLink": "https://www.thinkwork.org/sites/default/files/2024-01/DN_87_R_0.pdf",
+            "HQ": "Boston",
+            "DisabilityCategory": "Not Available",
+            "Age": "Not Available",
+            "RaceEthnicity": "",
+            "EmploymentRate": null,
+            "DataYear": "2000Ð2021",
+            "RawDataSource": "Social Security Administration, Office of Retirement and Disability Policy",
+            "Collaboration": "Institute for Community Inclusion, University of Massachusetts Boston,"
+          }
+        }
+      ]
+    },
+    {
+      "name": "academic research and non-profit advocacy and kessler",
+      "children": [
+        {
+          "name": "National Trends in Disability Employment\" (nTIDE)",
+          "details": {
+            "SourceLink": "https://www.researchondisability.org/season-9-episode-2-222024?mc_cid=0ddd3d10a7&mc_eid=8e903c7965",
+            "HQ": "",
+            "DisabilityCategory": "Hearing, Vision, Cognitive, Mobility, Self Care, Idependent living",
+            "Age": "16-64",
+            "RaceEthnicity": "",
+            "EmploymentRate": 37.8,
+            "DataYear": "2023-2024",
+            "RawDataSource": "",
+            "Collaboration": "Kessler Foundation and the University of New Hampshire's Institute on Disability/UCED"
+          }
+        }
+      ]
+    }
+  ]
+}
